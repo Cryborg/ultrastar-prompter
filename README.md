@@ -33,7 +33,6 @@ Les boutons − / + décalent les paroles par pas de 50 ms.
 ## Limites
 
 - Les clips `.avi` / `.divx` ne sont pas lisibles par les navigateurs : la pochette les remplace.
-- Les polices viennent de Google Fonts ; hors ligne, une police système prend le relais.
 
 ## Licence
 
