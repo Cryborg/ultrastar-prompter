@@ -5,7 +5,7 @@ Lecteur de karaoké pour le navigateur, centré sur l'affichage : il lit un doss
 ## Utilisation
 
 1. Ouvre `index.html` dans Chrome, Edge ou Firefox (aucune installation, aucun serveur).
-2. Clique sur « Choisir le dossier songs » et sélectionne ton dossier de chansons, par exemple `C:\Users\Admin\Documents\Ultrastar\songs`. Tu peux aussi le glisser sur la page.
+2. Clique sur « Choisir le dossier songs » et sélectionne ton dossier de chansons. Tu peux aussi le glisser sur la page.
 3. Choisis une chanson.
 
 Les fichiers ne quittent pas ta machine. Chaque chanson est un dossier `Artiste - Titre` contenant un `.txt` UltraStar, l'audio et éventuellement une pochette, un fond et un clip.
